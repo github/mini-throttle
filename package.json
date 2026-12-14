@@ -12,6 +12,8 @@
     "dist",
     "!dist/test",
     "!dist/umd/test",
+    "!dist/vitest.config.*",
+    "!dist/umd/vitest.config.*",
     "decorators"
   ],
   "main": "dist/umd/index.js",
