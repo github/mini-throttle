@@ -34,24 +34,21 @@
   "prettier": "@github/prettier-config",
   "devDependencies": {
     "@github/prettier-config": "0.0.4",
-    "@types/debug": "^4.1.12",
-    "@types/node": "^24.7.0",
-    "@vitest/browser": "^4.1.8",
-    "@vitest/browser-playwright": "^4.1.8",
-    "eslint": "^10.5.0",
-    "eslint-config-prettier": "^10.1.8",
+    "@types/debug": "^4.1.13",
+    "@types/node": "^24.19.5",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-compat": "^7.0.2",
-    "eslint-plugin-escompat": "^3.11.4",
-    "eslint-plugin-github": "^6.0.0",
-    "playwright": "^1.64.1",
-    "prettier": "^2.2.1",
+    "eslint-plugin-escompat": "^3.12.0",
+    "eslint-plugin-github": "^6.1.2",
+    "playwright": "^1.65.2",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.8"
+    "vitest": "^5.1.2"
   },
   "overrides": {
-    "eslint-plugin-github": {
-      "eslint": "$eslint"
-    },
     "eslint-plugin-import": {
       "eslint": "$eslint"
     },
@@ -59,7 +56,6 @@
       "eslint": "$eslint"
     },
     "eslint-plugin-eslint-comments": "npm:@eslint-community/eslint-plugin-eslint-comments@^4.7.2",
-    "@eslint/compat": "^2.1.0",
     "brace-expansion@1": "^1.1.18",
     "brace-expansion@5": "^5.0.9"
   }
