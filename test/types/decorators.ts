@@ -1,5 +1,4 @@
-// Compile-time checks, run under both decorator modes: `tsc -p test/types` (experimentalDecorators) and
-// `tsc -p test/standard` (standard decorators). Nothing here runs.
+// `npm run lint` checks this fixture under both legacy and standard decorators. Nothing here runs.
 import {debounce, throttle} from '../../decorators'
 
 export class Example {

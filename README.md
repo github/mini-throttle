@@ -71,3 +71,10 @@ class MyClass {
   }
 }
 ```
+
+### Building from source
+
+`npm run build` uses TypeScript 7 for both decorator checks, ES modules, and declarations for both output formats.
+Use `npm run tsc -- ...` rather than `npx tsc`: both installed compilers provide a `tsc` binary.
+TypeScript 5.9 remains for ESLint, Vitest's standard decorator transform, and converting the emitted JavaScript to UMD,
+which TypeScript 7 no longer emits.
